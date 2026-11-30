@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 
@@ -81,8 +79,9 @@
             <div>
 
                 @auth
-                <a href="{{ auth()->user()->isGuru() ? route('guru.dashboard') : route('admin.dashboard') }}"
-                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-espresso hover:bg-espresso-dark active:scale-[0.99] text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm hover:shadow transition-all duration-200 cursor-pointer" style="border: 1px solid green">
+                <a href="{{ auth()->user()->isGuru() ? route('guru.beranda') : route('admin.beranda') }}"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-espresso hover:bg-espresso-dark active:scale-[0.99] text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm hover:shadow transition-all duration-200 cursor-pointer"
+                    style="border: 1px solid green">
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                         <span style="color: black">Dashboard -></span>
                     </div>
@@ -137,7 +136,9 @@
 
                         <!-- CTA Utama -->
                         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                            <button onclick="openLoginModal()"
+                            <a href="{{route('login')}}">
+                                <button onclick="openLoginModal()"
+                              
                                 class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-sage hover:bg-sage-dark text-white font-semibold text-base shadow-md hover:shadow-lg transition-all active:scale-[0.98] cursor-pointer">
                                 <span>Masuk ke Portal Akademik</span>
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -145,6 +146,7 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                 </svg>
                             </button>
+                            </a>
                             <a href="#fitur"
                                 class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-4 rounded-xl bg-white hover:bg-gray-50 text-ink font-medium text-sm border border-gray-200 transition-colors">
                                 Pelajari Ringkasan

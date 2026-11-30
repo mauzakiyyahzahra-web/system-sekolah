@@ -1,4 +1,4 @@
-
+*ke login.blade.php :*
 <!DOCTYPE html>
 <html lang="id">
 
@@ -409,7 +409,7 @@
                                 Password
                             </label>
 
-                            <a href="#" class="text-[7px] font-semibold text-[#3F8056]">
+                            <a href="{{ route('password.request') }}" class="text-[7px] font-semibold text-[#3F8056]">
                                 Lupa password?
                             </a>
 

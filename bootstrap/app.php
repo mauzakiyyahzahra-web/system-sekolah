@@ -1,7 +1,7 @@
 <?php
 
-use App\Http\Middleware\GuruMiddleware;
-use App\Http\Middleware\AdminMiddleware;
+use App\Http\Middleware\AksesAdmin;
+use App\Http\Middleware\AksesGuru;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -15,8 +15,8 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->alias([
-                'isAdmin' => AdminMiddleware::class,
-                'isGuru' => GuruMiddleware::class,
+            'isAdmin' => AksesAdmin::class,
+            'isGuru' => AksesGuru::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {

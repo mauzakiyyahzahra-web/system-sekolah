@@ -26,15 +26,15 @@ class ResetPasswordController extends Controller
      *
      * @var string
      */
-   public function redirectTo(): string
+    public function redirectTo(): string
     {
-        if(Auth::user()->role == 'guru'){
-            return route('guru.dashboard');
-        }elseif(Auth::user()->role == 'admin'){
-            return route('admin.dashboard');
+        if (Auth::user()->role == 'guru') {
+            return route('guru.beranda');
+        } elseif (Auth::user()->role == 'admin') {
+            return route('admin.beranda');
         }
 
         return '/login';
-        
+
     }
 }
