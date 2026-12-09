@@ -1,4 +1,3 @@
-*ke login.blade.php :*
 <!DOCTYPE html>
 <html lang="id">
 
@@ -209,16 +208,16 @@
     </style>
 </head>
 
-<body class="bg-[#252525] min-h-screen p-2 font-inter">
+<body class="bg-[#eef3ef] min-h-screen font-inter antialiased">
 
     <!-- MAIN CONTAINER -->
-    <main class="main-layout flex w-full h-[calc(100vh-16px)] min-h-[650px] overflow-hidden border border-[#d7ded9]">
+    <main class="main-layout flex w-full min-h-screen overflow-hidden bg-white">
 
         <!-- ===================================== -->
         <!-- LEFT PANEL -->
         <!-- ===================================== -->
 
-        <section class="left-panel relative w-[54%] bg-school-green text-white overflow-hidden">
+        <section class="left-panel relative w-[54%] min-h-screen bg-school-green text-white overflow-hidden">
 
             <!-- Background Circle -->
             <div class="decoration w-[250px] h-[250px] border-[28px] border-white/[0.035] -top-[80px] right-[-80px]">
@@ -228,9 +227,9 @@
 
 
             <!-- LOGO -->
-            <div class="absolute top-[33px] left-[32px] z-10 flex items-center gap-2">
+            <div class="absolute top-8 left-8 sm:top-10 sm:left-10 z-10 flex items-center gap-2">
 
-                <div class="w-[29px] h-[29px] border-2 border-white rounded-[9px] flex items-center justify-center">
+                <div class="w-10 h-10 border-2 border-white rounded-[9px] flex items-center justify-center">
 
                     <svg viewBox="0 0 24 24" class="w-[17px] h-[17px]" fill="white">
                         <path d="M2 9.5L12 4L22 9.5L12 15L2 9.5Z" />
@@ -240,11 +239,11 @@
                 </div>
 
                 <div>
-                    <h2 class="text-[10px] font-bold tracking-tight">
+                    <h2 class="text-sm font-bold tracking-tight">
                         SMP Harapan Bangsa
                     </h2>
 
-                    <p class="text-[6px] tracking-[1px] text-white/80 mt-[2px]">
+                    <p class="text-[10px] tracking-[1px] text-white/80 mt-1">
                         SISTEM INFORMASI AKADEMIK
                     </p>
                 </div>
@@ -253,7 +252,7 @@
 
 
             <!-- SCHOOL ILLUSTRATION -->
-            <div class="absolute top-[28%] left-1/2 -translate-x-1/2 w-[70%] max-w-[330px]">
+            <div class="absolute top-[24%] left-1/2 -translate-x-1/2 w-[76%] max-w-[380px]">
 
                 <svg viewBox="0 0 340 210" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
 
@@ -315,19 +314,19 @@
 
 
             <!-- HERO TEXT -->
-            <div class="hero-content absolute top-[57.5%] left-[9%] right-[8%] z-10">
+            <div class="hero-content absolute top-[55%] left-[9%] right-[8%] z-10">
 
-                <p class="text-[#F4BB48] text-[8px] font-extrabold tracking-[2px] mb-3">
+                <p class="text-[#F4BB48] text-xs font-extrabold tracking-[2px] mb-4">
                     SELAMAT DATANG DI
                 </p>
 
-                <h1 class="text-[24px] leading-[1.25] font-extrabold tracking-tight mb-4">
+                <h1 class="text-3xl lg:text-4xl leading-tight font-extrabold tracking-tight mb-5">
                     Sistem Jadwal Mengajar
                     <br>
                     yang lebih teratur.
                 </h1>
 
-                <p class="text-[9px] leading-[1.9] text-white/85 max-w-[370px]">
+                <p class="text-base leading-relaxed text-white/85 max-w-[440px]">
                     Kelola jadwal, pantau aktivitas mengajar, dan tingkatkan
                     koordinasi sekolah dalam satu platform terpadu.
                 </p>
@@ -336,8 +335,8 @@
 
 
             <!-- FOOTER -->
-            <div class="absolute bottom-[5%] left-[7%] text-[6px] text-white/70 z-10">
-                ï¿½ 2025 SMP Harapan Bangsa ï¿½ Versi 2.1.0
+            <div class="absolute bottom-[5%] left-[7%] text-xs text-white/70 z-10">
+                © 2025 SMP Harapan Bangsa · Versi 2.1.0
             </div>
 
         </section>
@@ -347,22 +346,22 @@
         <!-- RIGHT PANEL -->
         <!-- ===================================== -->
 
-        <section class="right-panel relative w-[46%] bg-school-light flex items-center justify-center px-8">
+        <section class="right-panel relative w-[46%] min-h-screen bg-school-light flex items-center justify-center px-8 sm:px-12 lg:px-16">
 
-            <div class="w-full max-w-[287px]">
+            <div class="w-full max-w-[390px]">
 
                 <!-- LOGIN HEADER -->
-                <div class="mb-6">
+                <div class="mb-8">
 
-                    <p class="text-[7px] text-[#387954] font-bold tracking-[2px] mb-3">
+                    <p class="text-xs text-[#387954] font-bold tracking-[2px] mb-3">
                         PORTAL AKADEMIK
                     </p>
 
-                    <h1 class="text-[19px] font-extrabold text-school-text tracking-tight mb-2">
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-school-text tracking-tight mb-3">
                         Masuk ke akun Anda
                     </h1>
 
-                    <p class="text-[8px] text-gray-500">
+                    <p class="text-base text-gray-600">
                         Masukkan email sekolah yang telah terdaftar.
                     </p>
 
@@ -374,14 +373,14 @@
                     <!-- EMAIL INPUT -->
                     <div class="mb-3">
 
-                        <label class="block text-[7px] font-bold text-[#334A3B] mb-2">
+                        <label class="block text-sm font-semibold text-[#334A3B] mb-2">
                             Alamat Email
                         </label>
 
-                        <div class="flex items-center h-[32px] bg-white border border-[#E4EBE6] rounded-lg px-2 gap-2">
+                        <div class="flex items-center h-12 bg-white border border-[#DCE6DF] rounded-xl px-3 gap-3 focus-within:border-[#79a587] focus-within:ring-4 focus-within:ring-[#4B7D5C]/10 transition">
 
                             <!-- Email Icon -->
-                            <svg class="w-[12px] h-[12px] text-[#8A9B90] shrink-0" viewBox="0 0 24 24" fill="none"
+                            <svg class="w-5 h-5 text-[#8A9B90] shrink-0" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.5">
 
                                 <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -391,11 +390,11 @@
 
                             <input id="loginEmail" required autocomplete="username" type="email" name="email"
                                 placeholder="nama@harapanbangsa.sch.id"
-                                class="w-full text-[7px] text-gray-600 bg-transparent">
+                                class="w-full text-sm text-gray-700 bg-transparent">
 
                         </div>
 
-                        <p class="text-[6px] text-gray-500 mt-2">
+                        <p class="text-xs leading-relaxed text-gray-500 mt-2">
                             Peran ditentukan otomatis dari alamat email sekolah Anda.
                         </p>
 
@@ -405,21 +404,21 @@
 
                         <div class="flex justify-between items-center mb-2">
 
-                            <label class="text-[7px] font-bold text-[#334A3B]">
+                            <label class="text-sm font-semibold text-[#334A3B]">
                                 Password
                             </label>
 
-                            <a href="{{ route('password.request') }}" class="text-[7px] font-semibold text-[#3F8056]">
+                            <a href="{{ route('password.request') }}" class="text-sm font-semibold text-[#3F8056] hover:text-school-dark">
                                 Lupa password?
                             </a>
 
                         </div>
 
 
-                        <div class="flex items-center h-[32px] bg-white border border-[#E4EBE6] rounded-lg px-2 gap-2">
+                        <div class="flex items-center h-12 bg-white border border-[#DCE6DF] rounded-xl px-3 gap-3 focus-within:border-[#79a587] focus-within:ring-4 focus-within:ring-[#4B7D5C]/10 transition">
 
                             <!-- Lock Icon -->
-                            <svg class="w-[12px] h-[12px] text-[#8A9B90] shrink-0" viewBox="0 0 24 24" fill="none"
+                            <svg class="w-5 h-5 text-[#8A9B90] shrink-0" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.5">
 
                                 <rect x="5" y="10" width="14" height="11" rx="2" />
@@ -429,7 +428,7 @@
 
 
                             <input id="password" type="password" name="password"
-                                class="w-full text-[9px] tracking-[2px] text-gray-700 bg-transparent">
+                                class="w-full text-sm tracking-[2px] text-gray-700 bg-transparent">
 
 
                             <!-- Toggle Password -->
@@ -450,12 +449,12 @@
                     </div>
 
                     <!-- REMEMBER ME -->
-                    <div class="flex items-center gap-2 mb-4">
+                    <div class="flex items-center gap-2 mb-5">
 
                         <input type="checkbox" id="remember" checked
-                            class="w-[9px] h-[9px] accent-[#4B805F] cursor-pointer">
+                            class="w-4 h-4 accent-[#4B805F] cursor-pointer">
 
-                        <label for="remember" class="text-[7px] text-gray-500 cursor-pointer">
+                        <label for="remember" class="text-sm text-gray-600 cursor-pointer">
 
                             Ingat saya di perangkat ini
 
@@ -466,19 +465,19 @@
 
                     <!-- LOGIN BUTTON -->
                     <button type="submit" onclick="loginUser()"
-                        class="w-full h-[32px] bg-school-button hover:bg-school-dark text-white rounded-lg text-[8px] font-bold shadow-md transition duration-200 flex items-center justify-center gap-2">
+                        class="w-full min-h-12 bg-school-button hover:bg-school-dark text-white rounded-xl text-base font-semibold shadow-md hover:shadow-lg transition duration-200 flex items-center justify-center gap-2">
 
                         Masuk ke Dashboard
 
-                        <span class="text-[13px] font-normal">ï¿½</span>
+                        <span aria-hidden="true" class="text-xl font-normal">&#8594;</span>
 
                     </button>
                 </form>
 
                 <!-- SECURITY INFORMATION -->
-                <div class="mt-5 bg-[#EAF1ED] rounded-lg h-[27px] flex items-center justify-center gap-2">
+                <div class="mt-6 bg-[#EAF1ED] rounded-xl min-h-12 px-4 flex items-center justify-center gap-3">
 
-                    <svg class="w-[9px] h-[9px] text-[#718B7A]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    <svg class="w-4 h-4 text-[#718B7A] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.5">
 
                         <rect x="5" y="10" width="14" height="11" rx="2" />
@@ -486,7 +485,7 @@
 
                     </svg>
 
-                    <p class="text-[6px] text-[#74877B]">
+                    <p class="text-xs text-[#74877B]">
                         Akses aman dan terenkripsi oleh sistem sekolah
                     </p>
 

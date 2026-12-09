@@ -355,6 +355,165 @@
             .months-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
         }
     </style>
+    <style id="dashboard-readability">
+        body.admin-layout,
+        body.guru-layout {
+            padding: 0 !important;
+            background: #f3f7f5 !important;
+            font-family: Inter, ui-sans-serif, system-ui, sans-serif !important;
+            color: #243b2f;
+        }
+
+        .admin-layout .dashboard-layout,
+        .guru-layout .dashboard-layout {
+            min-height: 100vh !important;
+            border-radius: 0 !important;
+        }
+
+        .admin-layout #sidebar { width: 280px !important; }
+        .guru-layout #sidebar { width: 250px !important; }
+
+        .admin-layout #sidebar > div:first-child,
+        .guru-layout #sidebar > div:first-child {
+            min-height: 88px !important;
+            padding: 16px 22px !important;
+            gap: 12px !important;
+        }
+
+        .admin-layout #sidebar > div:first-child h1,
+        .guru-layout #sidebar > div:first-child h1 {
+            font-size: 17px !important;
+            line-height: 1.2 !important;
+        }
+
+        .admin-layout #sidebar > div:first-child p,
+        .guru-layout #sidebar > div:first-child p {
+            font-size: 10px !important;
+            line-height: 1.4 !important;
+            letter-spacing: 1.4px !important;
+        }
+
+        .admin-layout #sidebar > div:nth-child(2),
+        .guru-layout #sidebar > div:nth-child(2) {
+            padding: 22px 14px 16px !important;
+        }
+
+        .admin-layout #sidebar > div:nth-child(2) > p:first-child,
+        .guru-layout #sidebar > div:nth-child(2) > p:first-child {
+            font-size: 11px !important;
+            margin-bottom: 16px !important;
+        }
+
+        .admin-layout #sidebar nav a,
+        .guru-layout #sidebar nav a {
+            min-height: 46px !important;
+            padding: 11px 13px !important;
+            gap: 12px !important;
+            border-radius: 11px !important;
+            font-size: 14px !important;
+        }
+
+        .admin-layout #sidebar nav a svg,
+        .guru-layout #sidebar nav a svg {
+            width: 18px !important;
+            height: 18px !important;
+            flex-basis: 18px !important;
+        }
+
+        .admin-layout main.main-content > header,
+        .guru-layout main.main-content > header {
+            height: 76px !important;
+            min-height: 76px !important;
+            padding: 0 28px !important;
+        }
+
+        .admin-layout main.main-content > header h2,
+        .guru-layout main.main-content > header h2 {
+            font-size: 18px !important;
+            line-height: 1.3 !important;
+        }
+
+        .admin-layout main.main-content > header p,
+        .guru-layout main.main-content > header p {
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+        }
+
+        .admin-layout .header-search,
+        .guru-layout .header-search {
+            width: 250px !important;
+            height: 40px !important;
+            padding: 0 12px !important;
+        }
+
+        .admin-layout .header-search input,
+        .guru-layout .header-search input { font-size: 13px !important; }
+        .admin-layout .header-search span,
+        .guru-layout .header-search span { font-size: 10px !important; }
+        .admin-layout #notificationButton,
+        .guru-layout #notificationButton { width: 40px !important; height: 40px !important; }
+        .admin-layout #notificationButton svg,
+        .guru-layout #notificationButton svg { width: 18px !important; height: 18px !important; }
+        .admin-layout main.main-content > header .ml-1 > div:first-child,
+        .guru-layout main.main-content > header .ml-1 > div:first-child { width: 36px !important; height: 36px !important; font-size: 12px !important; }
+        .admin-layout main.main-content > header .ml-1 p:first-child,
+        .guru-layout main.main-content > header .ml-1 p:first-child { font-size: 12px !important; }
+        .admin-layout main.main-content > header .ml-1 p:last-child,
+        .guru-layout main.main-content > header .ml-1 p:last-child { font-size: 10px !important; }
+
+        .admin-layout main.main-content > .main-content { padding: 28px !important; }
+        .admin-layout main.main-content > .main-content > div:first-child h1 { font-size: 25px !important; }
+        .admin-layout main.main-content > .main-content > div:first-child p { font-size: 13px !important; }
+        .admin-layout main.main-content > .main-content > div:first-child a { font-size: 13px !important; }
+        .admin-layout .stats-grid > .dashboard-card { padding: 18px !important; min-height: 150px !important; }
+        .admin-layout .stats-grid > .dashboard-card > p { font-size: 13px !important; }
+        .admin-layout .stats-grid > .dashboard-card > h2 { font-size: 26px !important; }
+        .admin-layout .stats-grid > .dashboard-card > p:last-child { font-size: 12px !important; }
+        .admin-layout .main-grid { gap: 16px !important; }
+        .admin-layout .dashboard-card h3 { font-size: 14px !important; }
+        .admin-layout .dashboard-card p { font-size: 12px !important; }
+        .admin-layout .schedule-table thead tr { font-size: 11px !important; }
+        .admin-layout .schedule-table tbody { font-size: 13px !important; }
+        .admin-layout .schedule-table td span { font-size: 11px !important; }
+        .admin-layout #chartBars { height: 170px !important; }
+        .admin-layout #averageAttendance { font-size: 20px !important; }
+
+        .guru-layout main.main-content > div.flex-1 { padding: 28px !important; }
+        .guru-layout main.main-content > div.flex-1 > section:first-child { padding: 26px !important; min-height: 190px !important; margin-bottom: 20px !important; }
+        .guru-layout main.main-content > div.flex-1 > section:first-child p { font-size: 13px !important; }
+        .guru-layout main.main-content > div.flex-1 > section:first-child h1 { font-size: 25px !important; }
+        .guru-layout main.main-content > div.flex-1 > section:first-child a { font-size: 13px !important; padding: 11px 16px !important; }
+        .guru-layout main.main-content > div.flex-1 > section[aria-label="Halaman Guru"] { gap: 16px !important; margin-bottom: 20px !important; }
+        .guru-layout main.main-content > div.flex-1 > section[aria-label="Halaman Guru"] a { min-height: 86px; padding: 18px !important; }
+        .guru-layout main.main-content > div.flex-1 > section[aria-label="Halaman Guru"] a span span:first-child { font-size: 15px !important; }
+        .guru-layout main.main-content > div.flex-1 > section[aria-label="Halaman Guru"] a span span:last-child { font-size: 12px !important; }
+        .guru-layout .stats-grid { gap: 16px !important; margin-bottom: 20px !important; }
+        .guru-layout .stats-grid > div { padding: 16px !important; }
+        .guru-layout .stats-grid h3 { font-size: 22px !important; }
+        .guru-layout .stats-grid p { font-size: 12px !important; }
+        .guru-layout #agenda h2 { font-size: 15px !important; }
+        .guru-layout #agenda p,
+        .guru-layout #agenda a,
+        .guru-layout #agenda h3,
+        .guru-layout #agenda span { font-size: 12px !important; }
+        .guru-layout #agenda > div { padding: 15px 18px !important; }
+
+        @media (max-width: 700px) {
+            .admin-layout #sidebar,
+            .guru-layout #sidebar { width: 100% !important; }
+            .admin-layout main.main-content > header,
+            .guru-layout main.main-content > header { height: 68px !important; min-height: 68px !important; padding: 0 16px !important; }
+            .admin-layout main.main-content > .main-content,
+            .guru-layout main.main-content > div.flex-1 { padding: 18px !important; }
+            .admin-layout .main-grid { grid-template-columns: 1fr !important; }
+            .admin-layout .stats-grid,
+            .guru-layout .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+            .guru-layout main.main-content > div.flex-1 > section:first-child h1,
+            .admin-layout main.main-content > .main-content > div:first-child h1 { font-size: 22px !important; }
+            .admin-layout .header-search,
+            .guru-layout .header-search { display: none !important; }
+        }
+    </style>
 </head>
 
 <body class="bg-[#252525] min-h-screen p-[9px] font-inter text-school-text {{ request()->routeIs('guru.*') ? 'guru-layout' : (request()->routeIs('admin.*') ? 'admin-layout' : '') }} {{ request()->routeIs('guru.kalender.*', 'admin.kalender.*') ? 'guru-calendar-layout' : '' }}">
@@ -539,18 +698,6 @@
                         </svg> Keluar
                     </button>
                 </form>
-
-
-                <button onclick="toggleSidebar()"
-                    class="flex items-center gap-2 text-[7px] text-[#829187] hover:text-school-green">
-
-                    <svg id="sidebar-icon" class="w-[12px] h-[12px]" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="1.5">
-                        <path d="M15 18L9 12L15 6" />
-                    </svg>
-
-                    Ciutkan sidebar
-                </button>
 
             </div>
 
