@@ -19,9 +19,15 @@ class JadwalPelajaran extends Model
         'guru_id',
         'mata_pelajaran',
         'hari',
+        'tanggal',
         'jam_mulai',
         'jam_selesai',
     ];
+
+    protected function casts(): array
+    {
+        return ['tanggal' => 'date'];
+    }
 
     public function kelas(): BelongsTo
     {

@@ -42,6 +42,9 @@ class BerandaController extends Controller
         $todaySchedules = JadwalPelajaran::query()
             ->with(['kelas:id,tingkat,rombel', 'guru:id,name'])
             ->where('hari', $todayName)
+            ->where(function ($query) use ($today): void {
+                $query->whereNull('tanggal')->orWhereDate('tanggal', $today);
+            })
             ->orderBy('jam_mulai')
             ->get()
             ->map(function (JadwalPelajaran $schedule) use ($today, $now): array {

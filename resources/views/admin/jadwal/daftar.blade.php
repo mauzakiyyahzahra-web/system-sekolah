@@ -24,7 +24,7 @@
             <table class="w-full min-w-[760px] text-left">
                 <thead class="bg-[#f8faf9] text-[10px] uppercase tracking-wider text-[#849188]">
                     <tr>
-                        <th class="px-5 py-4 font-semibold">Hari</th>
+                        <th class="px-5 py-4 font-semibold">Tanggal</th>
                         <th class="px-5 py-4 font-semibold">Waktu</th>
                         <th class="px-5 py-4 font-semibold">Kelas</th>
                         <th class="px-5 py-4 font-semibold">Mata Pelajaran</th>
@@ -35,7 +35,7 @@
                 <tbody class="divide-y divide-[#edf1ee]">
                     @forelse ($schedules as $jadwal)
                     <tr class="hover:bg-[#fbfcfb]">
-                        <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->hari }}
+                        <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->tanggal?->format('d/m/Y') ?? $jadwal->hari }}
 
                         </td>
                         <td class="whitespace-nowrap px-5 py-4 text-[#718077]">

@@ -32,7 +32,7 @@
                     <tbody class="divide-y divide-[#edf1ee]">
                         @forelse ($schedules as $jadwal)
                             <tr class="hover:bg-[#fbfcfb]">
-                                <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->hari }}</td>
+                                <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->tanggal?->format('d/m/Y') ?? $jadwal->hari }}</td>
                                 <td class="whitespace-nowrap px-5 py-4 text-[#718077]">{{ substr($jadwal->jam_mulai, 0, 5) }} – {{ substr($jadwal->jam_selesai, 0, 5) }}</td>
                                 <td class="whitespace-nowrap px-5 py-4 text-[#526258]"><span class="mr-2 inline-block h-2 w-2 rounded-full bg-[#5b9470]"></span>{{ $jadwal->mata_pelajaran }}</td>
                                 <td class="whitespace-nowrap px-5 py-4"><span class="rounded-lg bg-[#eff3f0] px-2.5 py-1.5 text-xs font-semibold text-[#526258]">{{ $selectedClass->tingkat }} {{ $selectedClass->rombel }}</span></td>

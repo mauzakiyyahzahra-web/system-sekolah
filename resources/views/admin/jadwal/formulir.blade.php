@@ -47,16 +47,9 @@
 </label>
 
 <label class="block font-semibold text-[#526258]">
-    Hari
-    <select name="hari" required class="mt-2 h-11 w-full rounded-xl border border-[#dfe8e2] bg-white px-3 font-normal">
-        <option value="">Pilih hari</option>
-        @foreach ($days as $day)
-            <option value="{{ $day }}" @selected(old('hari', $jadwal?->hari) === $day)>
-                {{ $day }}
-            </option>
-        @endforeach
-    </select>
-    @error('hari')
+    Tanggal Jadwal
+    <input type="date" name="tanggal" value="{{ old('tanggal', $jadwal?->tanggal?->format('Y-m-d')) }}" min="{{ now()->toDateString() }}" required class="mt-2 h-11 w-full rounded-xl border border-[#dfe8e2] bg-white px-3 font-normal">
+    @error('tanggal')
         <span class="mt-1 block text-xs font-normal text-red-600">{{ $message }}</span>
     @enderror
 </label>

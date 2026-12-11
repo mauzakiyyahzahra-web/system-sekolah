@@ -30,13 +30,13 @@
                     <tbody class="divide-y divide-[#edf1ee]">
                         @forelse ($schedules as $jadwal)
                             <tr class="hover:bg-[#fbfcfb]">
-                                <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->hari }}</td>
+                                <td class="whitespace-nowrap px-5 py-4 font-semibold text-[#304538]">{{ $jadwal->tanggal?->format('d/m/Y') ?? $jadwal->hari }}</td>
                                 <td class="whitespace-nowrap px-5 py-4 text-[#718077]">{{ substr($jadwal->jam_mulai, 0, 5) }} – {{ substr($jadwal->jam_selesai, 0, 5) }}</td>
                                 <td class="whitespace-nowrap px-5 py-4 text-[#526258]"><span class="mr-2 inline-block h-2 w-2 rounded-full bg-[#5b9470]"></span>{{ $jadwal->mata_pelajaran }}</td>
                                 <td class="whitespace-nowrap px-5 py-4"><span class="rounded-lg bg-[#eff3f0] px-2.5 py-1.5 text-xs font-semibold text-[#526258]">{{ $jadwal->kelas->tingkat }} {{ $jadwal->kelas->rombel }}</span></td>
                                 <td class="whitespace-nowrap px-5 py-4 text-[#718077]">{{ $jadwal->kelas->ruang ?: '—' }}</td>
                                 <td class="whitespace-nowrap px-5 py-4">
-                                    @if ($jadwal->hari === $todayName)
+                                    @if ($jadwal->tanggal?->isToday() || (! $jadwal->tanggal && $jadwal->hari === $todayName))
                                         <span class="inline-flex rounded-full bg-[#fff2d9] px-2.5 py-1 text-[9px] font-semibold text-[#a96e18]"><span class="mr-1.5">?</span>Hari ini</span>
                                     @else
                                         <span class="inline-flex rounded-full bg-[#e8f2eb] px-2.5 py-1 text-[9px] font-semibold text-[#39764d]"><span class="mr-1.5">?</span>Terjadwal</span>
