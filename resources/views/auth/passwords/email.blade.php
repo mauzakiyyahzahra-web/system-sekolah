@@ -1,47 +1,57 @@
-@extends('layout.aplikasi')
+﻿@extends('layout.aplikasi')
 
 @section('content')
-<div class="container">
-    <div class="row justify-content-center">
-        <div class="col-md-8">
-            <div class="card">
-                <div class="card-header">{{ __('Reset Password') }}</div>
+<main class="relative flex min-h-[calc(100vh-64px)] items-center justify-center overflow-hidden bg-[#F3F7F5] px-5 py-12 sm:px-8">
+    <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#E9AC38]/10 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-[#4B7D5C]/10 blur-3xl"></div>
 
-                <div class="card-body">
-                    @if (session('status'))
-                        <div class="alert alert-success" role="alert">
-                            {{ session('status') }}
-                        </div>
-                    @endif
+    <section class="relative w-full max-w-lg overflow-hidden rounded-3xl border border-[#E4ECE6] bg-white shadow-[0_24px_70px_rgba(41,67,51,0.10)]">
+        <div class="h-2 bg-gradient-to-r from-[#315D43] via-[#4B7D5C] to-[#E9AC38]"></div>
+        <div class="p-7 sm:p-10">
+            <a href="{{ route('login') }}" class="mb-9 inline-flex items-center gap-2 text-sm font-semibold text-[#4B7D5C] transition hover:text-[#315D43]">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                Kembali ke halaman masuk
+            </a>
 
-                    <form method="POST" action="{{ route('password.email') }}">
-                        @csrf
+            <div class="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EDF4EF] text-[#3F7252]">
+                <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3" stroke-linecap="round"/></svg>
+            </div>
 
-                        <div class="row mb-3">
-                            <label for="email" class="col-md-4 col-form-label text-md-end">{{ __('Email Address') }}</label>
+            <p class="mb-3 text-xs font-bold tracking-[0.18em] text-[#4B7D5C]">BANTUAN AKUN</p>
+            <h1 class="text-3xl font-extrabold tracking-tight text-[#193A2B] sm:text-4xl">Lupa password?</h1>
+            <p class="mt-3 text-sm leading-6 text-[#6B7C70]">Jangan khawatir. Masukkan email sekolah Anda dan kami akan mengirimkan tautan untuk membuat password baru.</p>
 
-                            <div class="col-md-6">
-                                <input id="email" type="email" class="form-control @error('email') is-invalid @enderror" name="email" value="{{ old('email') }}" required autocomplete="email" autofocus>
-
-                                @error('email')
-                                    <span class="invalid-feedback" role="alert">
-                                        <strong>{{ $message }}</strong>
-                                    </span>
-                                @enderror
-                            </div>
-                        </div>
-
-                        <div class="row mb-0">
-                            <div class="col-md-6 offset-md-4">
-                                <button type="submit" class="btn btn-primary">
-                                    {{ __('Send Password Reset Link') }}
-                                </button>
-                            </div>
-                        </div>
-                    </form>
+            @if (session('status'))
+                <div class="mt-6 flex gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm leading-6 text-emerald-800" role="status">
+                    <svg class="mt-0.5 h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>{{ session('status') }}</span>
                 </div>
+            @endif
+
+            <form class="mt-8 space-y-5" method="POST" action="{{ route('password.email') }}">
+                @csrf
+                <div>
+                    <label for="email" class="mb-2 block text-sm font-semibold text-[#334A3B]">Alamat email</label>
+                    <div class="flex h-12 items-center gap-3 rounded-xl border border-[#DCE6DF] bg-[#FBFCFB] px-4 transition focus-within:border-[#79A587] focus-within:ring-4 focus-within:ring-[#4B7D5C]/10">
+                        <svg class="h-5 w-5 shrink-0 text-[#8A9B90]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                        <input id="email" type="email" name="email" value="{{ old('email') }}" required autocomplete="email" autofocus placeholder="nama@harapanbangsa.sch.id" class="w-full border-0 bg-transparent text-sm text-[#334A3B] outline-none placeholder:text-[#A0ADA4]">
+                    </div>
+                    @error('email')
+                        <p class="mt-2 text-sm text-red-600" role="alert">{{ $message }}</p>
+                    @enderror
+                </div>
+
+                <button type="submit" class="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#4B7D5C] px-5 py-3 text-sm font-semibold text-white shadow-md shadow-[#4B7D5C]/15 transition hover:bg-[#315D43] focus:outline-none focus:ring-4 focus:ring-[#4B7D5C]/20">
+                    Kirim tautan reset password
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </form>
+
+            <div class="mt-7 flex items-start gap-3 rounded-xl bg-[#F3F7F5] px-4 py-3.5">
+                <svg class="mt-0.5 h-4 w-4 shrink-0 text-[#718B7A]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <p class="text-xs leading-5 text-[#74877B]">Tautan reset akan dikirim ke email yang terdaftar di sistem sekolah.</p>
             </div>
         </div>
-    </div>
-</div>
+    </section>
+</main>
 @endsection
