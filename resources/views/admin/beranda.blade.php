@@ -133,7 +133,7 @@
             </div>
 
             <p class="text-[8px] text-[#78887D] mt-[15px]">
-                Agenda Akademik Mendatang
+                Agenda Akademik Menda[tang]
             </p>
 
             <h2 class="text-[19px] font-extrabold text-[#304538] mt-[5px]">
