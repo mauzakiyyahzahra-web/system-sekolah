@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Direktori Guru' : (request()->routeIs('admin.laporan.*') ? 'Laporan Absensi' : 'Dashboard Admin')) : 'Dashboard Guru' }} - SMP Harapan Bangsa</title>
+    <title>{{ request()->routeIs('admin.kalender.*', 'guru.kalender.*') ? 'Kalender Akademik' : (request()->routeIs('admin.kelas.*') ? 'Data Kelas' : (request()->routeIs('admin.jadwal.*') ? 'Kelola Jadwal' : (request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Direktori Guru' : (request()->routeIs('admin.laporan.*') ? 'Laporan Absensi' : 'Dashboard Admin')) : 'Dashboard Guru'))) }} - SMP Harapan Bangsa</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -720,11 +720,11 @@
                 <!-- PAGE TITLE -->
                 <div>
                     <h2 class="text-[12px] font-extrabold text-[#294333]">
-                        {{ request()->routeIs('admin.kalender.*', 'guru.kalender.*') ? 'Kalender Akademik' : (request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Direktori Guru' : (request()->routeIs('admin.laporan.*') ? 'Laporan Absensi' : 'Dashboard Admin')) : (request()->routeIs('profil.ubah') ? 'Edit Profil' : (request()->routeIs('guru.jadwal-saya.*') ? 'Jadwal Saya' : (request()->routeIs('guru.jadwal-perkelas.*') ? 'Jadwal per Kelas' : (request()->routeIs('guru.izin.*') ? 'Pengajuan Izin' : 'Beranda Guru'))))) }}
+                        {{ request()->routeIs('admin.kelas.*') ? 'Data Kelas' : (request()->routeIs('admin.jadwal.*') ? 'Kelola Jadwal' : (request()->routeIs('admin.kalender.*', 'guru.kalender.*') ? 'Kalender Akademik' : (request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Direktori Guru' : (request()->routeIs('admin.laporan.*') ? 'Laporan Absensi' : 'Dashboard Admin')) : (request()->routeIs('profil.ubah') ? 'Edit Profil' : (request()->routeIs('guru.jadwal-saya.*') ? 'Jadwal Saya' : (request()->routeIs('guru.jadwal-perkelas.*') ? 'Jadwal per Kelas' : (request()->routeIs('guru.izin.*') ? 'Pengajuan Izin' : 'Beranda Guru'))))))) }}
                     </h2>
 
                     <p class="text-[7px] text-gray-500 mt-1">
-                        {{ request()->routeIs('admin.kalender.*', 'guru.kalender.*') ? 'Lihat agenda akademik sekolah' : (request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Kelola profil, mata pelajaran, dan akses akun tenaga pengajar' : (request()->routeIs('admin.laporan.*') ? 'Analisis kehadiran dan rekap bulanan' : 'Kelola sistem informasi akademik sekolah')) : (request()->routeIs('profil.ubah') ? 'Perbarui informasi akun Anda' : (request()->routeIs('guru.jadwal-saya.*') ? 'Jadwal mengajar mingguan Anda' : (request()->routeIs('guru.jadwal-perkelas.*') ? 'Lihat agenda belajar setiap kelas' : (request()->routeIs('guru.izin.*') ? 'Ajukan dan pantau izin ketidakhadiran mengajar' : 'Ringkasan agenda mengajar Anda'))))) }}
+                        {{ request()->routeIs('admin.kelas.*') ? 'Ringkasan kelas aktif, wali kelas, dan tingkat kehadiran siswa' : (request()->routeIs('admin.jadwal.*') ? 'Atur jadwal mengajar berdasarkan kelas, guru, dan waktu pelajaran' : (request()->routeIs('admin.kalender.*', 'guru.kalender.*') ? 'Lihat agenda akademik sekolah' : (request()->routeIs('admin.*') ? (request()->routeIs('admin.guru.*') ? 'Kelola profil, mata pelajaran, dan akses akun tenaga pengajar' : (request()->routeIs('admin.laporan.*') ? 'Analisis kehadiran dan rekap bulanan' : 'Kelola sistem informasi akademik sekolah')) : (request()->routeIs('profil.ubah') ? 'Perbarui informasi akun Anda' : (request()->routeIs('guru.jadwal-saya.*') ? 'Jadwal mengajar mingguan Anda' : (request()->routeIs('guru.jadwal-perkelas.*') ? 'Lihat agenda belajar setiap kelas' : (request()->routeIs('guru.izin.*') ? 'Ajukan dan pantau izin ketidakhadiran mengajar' : 'Ringkasan agenda mengajar Anda'))))))) }}
                     </p>
                 </div>
 
