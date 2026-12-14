@@ -252,7 +252,7 @@
 
 
             <!-- SCHOOL ILLUSTRATION -->
-            <div class="absolute top-[24%] left-1/2 -translate-x-1/2 w-[76%] max-w-95">
+            <div class="absolute top-[18%] left-1/2 -translate-x-1/2 w-[58%] max-w-[32rem]">
 
                 <svg viewBox="0 0 340 210" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
 
@@ -314,7 +314,7 @@
 
 
             <!-- HERO TEXT -->
-            <div class="hero-content absolute top-[55%] left-[9%] right-[8%] z-10">
+            <div class="hero-content absolute top-[58%] left-[9%] right-[8%] z-10">
 
                 <p class="text-[#F4BB48] text-xs font-extrabold tracking-[2px] mb-4">
                     SELAMAT DATANG DI
