@@ -464,7 +464,7 @@
 
 
                     <!-- LOGIN BUTTON -->
-                    <button type="submit" onclick="loginUser()"
+                    <button type="submit"
                         class="w-full min-h-12 bg-school-button hover:bg-school-dark text-white rounded-xl text-base font-semibold shadow-md hover:shadow-lg transition duration-200 flex items-center justify-center gap-2">
 
                         Masuk ke Dashboard
