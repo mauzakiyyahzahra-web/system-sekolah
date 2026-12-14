@@ -34,7 +34,7 @@ class JadwalPerkelasController extends Controller
 
         $weekStart = Carbon::now()->startOfWeek(Carbon::MONDAY);
         $weekEnd = $weekStart->copy()->addDays(4);
-        $weekLabel = $weekStart->format('j').'–'.$weekEnd->format('j').' '.$this->indonesianMonth($weekEnd->month).' '.$weekEnd->year;
+        $weekLabel = $weekStart->format('j').'-'.$weekEnd->format('j').' '.$this->indonesianMonth($weekEnd->month).' '.$weekEnd->year;
 
         return view('guru.jadwal-perkelas.daftar', compact('classes', 'selectedClass', 'schedules', 'weekLabel'));
     }
