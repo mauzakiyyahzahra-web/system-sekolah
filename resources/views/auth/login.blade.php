@@ -220,10 +220,10 @@
         <section class="left-panel relative w-[54%] min-h-screen bg-school-green text-white overflow-hidden">
 
             <!-- Background Circle -->
-            <div class="decoration w-[250px] h-[250px] border-[28px] border-white/[0.035] -top-[80px] right-[-80px]">
+            <div class="decoration w-62.5 h-62.5 border-28 border-white/[0.035] -top-20 -right-20">
             </div>
 
-            <div class="decoration w-[250px] h-[250px] bg-[#A2A84B]/20 -bottom-[90px] -left-[50px]"></div>
+            <div class="decoration w-62.5 h-62.5 bg-[#A2A84B]/20 -bottom-22.5 -left-12.5"></div>
 
 
             <!-- LOGO -->
@@ -231,7 +231,7 @@
 
                 <div class="w-10 h-10 border-2 border-white rounded-[9px] flex items-center justify-center">
 
-                    <svg viewBox="0 0 24 24" class="w-[17px] h-[17px]" fill="white">
+                    <svg viewBox="0 0 24 24" class="w-4.25 h-4.25" fill="white">
                         <path d="M2 9.5L12 4L22 9.5L12 15L2 9.5Z" />
                         <path d="M6 12V17C9 20 15 20 18 17V12L12 15.5L6 12Z" />
                     </svg>
@@ -252,7 +252,7 @@
 
 
             <!-- SCHOOL ILLUSTRATION -->
-            <div class="absolute top-[24%] left-1/2 -translate-x-1/2 w-[76%] max-w-[380px]">
+            <div class="absolute top-[24%] left-1/2 -translate-x-1/2 w-[76%] max-w-95">
 
                 <svg viewBox="0 0 340 210" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
 
@@ -326,7 +326,7 @@
                     yang lebih teratur.
                 </h1>
 
-                <p class="text-base leading-relaxed text-white/85 max-w-[440px]">
+                <p class="text-base leading-relaxed text-white/85 max-w-110">
                     Kelola jadwal, pantau aktivitas mengajar, dan tingkatkan
                     koordinasi sekolah dalam satu platform terpadu.
                 </p>
@@ -348,7 +348,7 @@
 
         <section class="right-panel relative w-[46%] min-h-screen bg-school-light flex items-center justify-center px-8 sm:px-12 lg:px-16">
 
-            <div class="w-full max-w-[390px]">
+            <div class="w-full max-w-97.5">
 
                 <!-- LOGIN HEADER -->
                 <div class="mb-8">
@@ -434,7 +434,7 @@
                             <!-- Toggle Password -->
                             <button type="button" onclick="togglePassword()" class="shrink-0">
 
-                                <svg class="w-[12px] h-[12px] text-[#829389]" viewBox="0 0 24 24" fill="none"
+                                <svg class="w-3 h-3 text-[#829389]" viewBox="0 0 24 24" fill="none"
                                     stroke="currentColor" stroke-width="1.5">
 
                                     <path d="M2 12S5.5 5 12 5S22 12 22 12S18.5 19 12 19S2 12 2 12Z" />
