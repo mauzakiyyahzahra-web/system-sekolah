@@ -30,7 +30,7 @@ class JadwalSayaController extends Controller
             'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
             'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember',
         ];
-        $weekLabel = $weekStart->format('j').'–'.$weekEnd->format('j').' '.$monthNames[$weekEnd->month - 1].' '.$weekEnd->year;
+        $weekLabel = $weekStart->format('j').'-'.$weekEnd->format('j').' '.$monthNames[$weekEnd->month - 1].' '.$weekEnd->year;
         $todayName = self::DAYS[Carbon::now()->dayOfWeekIso - 1];
 
         return view('guru.jadwal-saya.daftar', compact('schedules', 'weekLabel', 'todayName'));
