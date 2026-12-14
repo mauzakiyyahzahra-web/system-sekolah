@@ -15,7 +15,7 @@ class KelasController extends Controller
 {
     private const LEVELS = ['VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
-    private const SECTIONS = ['A', 'B', 'C', 'D', 'E', 'F'];
+    private const SECTIONS = ['A', 'B', 'C'];
 
     public function index(Request $request): View
     {
@@ -46,10 +46,10 @@ class KelasController extends Controller
     public function store(Request $request): RedirectResponse
     {
         $normalizedClassName = strtoupper(trim($request->string('nama_kelas')->toString()));
-        preg_match('/^(VII|VIII|IX|X|XI|XII)\s+([A-F])$/', $normalizedClassName, $classNameParts);
+        preg_match('/^(VII|VIII|IX|X|XI|XII)\s+([A-C])$/', $normalizedClassName, $classNameParts);
 
         $data = $request->validate([
-            'nama_kelas' => ['required', 'string', 'max:20', 'regex:/^(VII|VIII|IX|X|XI|XII)\s+[A-F]$/i'],
+            'nama_kelas' => ['required', 'string', 'max:20', 'regex:/^(VII|VIII|IX|X|XI|XII)\s+[A-C]$/i'],
             'jumlah_siswa' => ['required', 'integer', 'between:0,100'],
             'wali_kelas_id' => [
                 'nullable',
